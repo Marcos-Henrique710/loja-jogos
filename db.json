@@ -1,0 +1,32 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "description": "Aventura epica em mundo aberto",
+      "price": 299.9,
+      "category": "Aventura"
+    },
+    {
+      "id": 2,
+      "title": "Elden Ring",
+      "description": "RPG soulslike com FromSoftware",
+      "price": 399.9,
+      "category": "RPG"
+    },
+    {
+      "id": 3,
+      "title": "FIFA 25",
+      "description": "Simulador de futebol oficial",
+      "price": 349.9,
+      "category": "Esportes"
+    },
+    {
+      "id": 4,
+      "title": "Cyberpunk 2077",
+      "description": "RPG de acao futurista",
+      "price": 279.9,
+      "category": "RPG"
+    }
+  ]
+}
